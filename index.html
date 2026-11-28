@@ -9,6 +9,58 @@
 <meta name="description" content="Tradição gaúcha em cuias, facas, bombas, erva-mate, personalizados e cestas de presentes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  
+/* AJUSTE DO CABEÇALHO */
+header {
+  gap: 12px;
+  min-width: 0;
+}
+
+.logo img {
+  width: clamp(150px, 38vw, 240px) !important;
+  max-width: 100%;
+  height: auto;
+}
+
+nav {
+  flex: 1;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.menu {
+  flex-shrink: 0;
+}
+
+@media (max-width: 800px) {
+  header {
+    padding: 12px 5%;
+    position: sticky;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #faf8f3;
+    padding: 22px;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 20;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .menu {
+    display: block;
+  }
+}
+  
 <style>
 :root {
   --dark:#20251f;
