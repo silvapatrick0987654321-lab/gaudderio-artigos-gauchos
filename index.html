@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#20251f">
+<title>Gauddério | Artigos Gaúchos</title>
+<meta name="description" content="Tradição gaúcha em cuias, facas, bombas, erva-mate, personalizados e cestas de presentes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --dark:#20251f;
+  --green:#46583d;
+  --cream:#f2eadc;
+  --gold:#c5a66b;
+  --text:#302d26;
+  --muted:#827b6e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:#faf8f3;color:var(--text)}
+a{text-decoration:none;color:inherit}
+button{font:inherit;cursor:pointer}
+.topbar{
+ background:var(--dark);color:#e8dfce;
+ text-align:center;padding:9px;font-size:11px;
+ letter-spacing:1.5px
+}
+header{
+ background:#faf8f3;padding:18px 6%;
+ display:flex;align-items:center;justify-content:space-between;
+ border-bottom:1px solid #e9e3d8;position:sticky;top:0;z-index:10
+}
+.logo{font-family:'Playfair Display',serif;font-size:25px;font-weight:700;letter-spacing:2px;color:var(--dark)}
+.logo small{display:block;font-family:'DM Sans';font-size:9px;letter-spacing:4px;text-align:center;color:var(--green)}
+nav{display:flex;gap:25px;font-size:12px;font-weight:600}
+nav a:hover{color:var(--green)}
+.menu{display:none;background:none;border:0;font-size:25px}
+.hero{
+ min-height:520px;background:linear-gradient(90deg,rgba(24,30,24,.92),rgba(24,30,24,.28)),url('https://images.unsplash.com/photo-1511497584788-876760111969?w=1800') center/cover;
+ display:flex;align-items:center;padding:70px 8%;color:white
+}
+.hero-content{max-width:570px}
+.eyebrow{color:#d9bd85;font-size:11px;letter-spacing:4px;font-weight:700;text-transform:uppercase}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(42px,7vw,68px);line-height:1.08;margin:20px 0}
+.hero p{color:#e4dfd5;line-height:1.8;font-size:15px;max-width:470px}
+.btn{
+ display:inline-block;background:var(--gold);color:#25251f;
+ padding:15px 25px;margin-top:28px;font-size:11px;
+ font-weight:700;letter-spacing:1.5px;border:0
+}
+.btn:hover{background:#dfc38e}
+.section{padding:75px 7%}
+.section-head{text-align:center;margin-bottom:38px}
+.section-head span{color:var(--green);font-size:10px;letter-spacing:3px;font-weight:700}
+.section-head h2{font-family:'Playfair Display',serif;font-size:36px;margin:10px 0;color:var(--dark)}
+.section-head p{font-size:13px;color:var(--muted)}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.category{position:relative;height:230px;overflow:hidden;background:#ddd}
+.category img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.category:hover img{transform:scale(1.06)}
+.category:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.category h3{position:absolute;bottom:22px;left:22px;color:white;z-index:1;font-family:'Playfair Display',serif;font-size:25px}
+.products{background:#f0ede5}
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.product{background:#fff;padding-bottom:20px}
+.product img{width:100%;height:220px;object-fit:cover}
+.product-info{padding:17px}
+.product-info small{color:var(--green);font-size:9px;letter-spacing:2px;text-transform:uppercase}
+.product-info h3{font-family:'Playfair Display',serif;font-size:19px;margin:8px 0}
+.product-info p{font-size:12px;color:var(--muted);line-height:1.6}
+.product-info a{display:inline-block;margin-top:15px;color:var(--green);font-size:11px;font-weight:700;border-bottom:1px solid var(--gold);padding-bottom:4px}
+.custom{
+ background:var(--dark);color:white;display:grid;
+ grid-template-columns:1fr 1fr;align-items:center;gap:50px
+}
+.custom img{width:100%;height:360px;object-fit:cover}
+.custom h2{font-family:'Playfair Display',serif;font-size:39px;margin:15px 0}
+.custom p{font-size:14px;line-height:1.9;color:#d0cec5}
+.custom .btn{margin-top:22px}
+.gift{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.gift img{width:100%;height:350px;object-fit:cover}
+.gift h2{font-family:'Playfair Display',serif;font-size:38px;color:var(--dark);margin:15px 0}
+.gift p{font-size:14px;line-height:1.9;color:var(--muted)}
+.quote{background:#e9e3d7;text-align:center;padding:65px 10%}
+.quote h2{font-family:'Playfair Display',serif;font-size:30px;color:var(--dark)}
+.quote p{margin-top:12px;color:var(--muted);font-size:13px}
+footer{background:var(--dark);color:#eee5d5;padding:50px 7% 20px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}
+footer h3{font-family:'Playfair Display',serif;font-size:24px;margin-bottom:15px}
+footer p,footer a{font-size:12px;color:#c4c0b6;line-height:2}
+footer h4{font-size:12px;margin-bottom:12px;color:var(--gold)}
+.copyright{border-top:1px solid #454a42;margin-top:35px;padding-top:18px;text-align:center;font-size:10px;color:#aaa}
+.whatsapp{
+ position:fixed;right:20px;bottom:20px;width:55px;height:55px;
+ border-radius:50%;background:#258b51;color:white;
+ display:flex;align-items:center;justify-content:center;
+ font-size:25px;z-index:20;box-shadow:0 5px 20px #0003
+}
+@media(max-width:750px){
+ header{padding:15px 5%}
+ nav{display:none;position:absolute;top:70px;left:0;right:0;background:#faf8f3;padding:25px;flex-direction:column;gap:20px}
+ nav.open{display:flex}
+ .menu{display:block}
+ .hero{min-height:490px;padding:55px 7%}
+ .categories{grid-template-columns:repeat(2,1fr);gap:10px}
+ .category{height:175px}
+ .category h3{font-size:20px;left:13px;bottom:15px}
+ .section{padding:55px 5%}
+ .section-head h2{font-size:29px}
+ .product-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+ .product img{height:160px}
+ .product-info{padding:12px}
+ .custom,.gift{grid-template-columns:1fr;gap:25px}
+ .custom img,.gift img{height:260px}
+ .custom h2,.gift h2{font-size:31px}
+ .footer-grid{grid-template-columns:1fr 1fr}
+ .footer-grid>div:first-child{grid-column:1/-1}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">TRADIÇÃO, QUALIDADE E CULTURA GAÚCHA</div>
+
+<header>
+ <a href="#" class="logo">GAUDDÉRIO<small>ARTIGOS GAÚCHOS</small></a>
+ <nav id="nav">
+  <a href="#inicio">INÍCIO</a>
+  <a href="#categorias">CATEGORIAS</a>
+  <a href="#produtos">PRODUTOS</a>
+  <a href="#personalizados">PERSONALIZADOS</a>
+  <a href="#contato">CONTATO</a>
+ </nav>
+ <button class="menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="hero-content">
+  <span class="eyebrow">Nossa tradição, nossas raízes</span>
+  <h1>A essência gaúcha em cada detalhe.</h1>
+  <p>Artigos para o teu mate, presentes especiais e produtos que carregam a tradição e o orgulho da cultura gaúcha.</p>
+  <a href="#categorias" class="btn">EXPLORAR PRODUTOS →</a>
+ </div>
+</section>
+
+<section class="section" id="categorias">
+ <div class="section-head">
+  <span>EXPLORE NOSSO UNIVERSO</span>
+  <h2>Nossas categorias</h2>
+  <p>Tradição e qualidade para todos os momentos.</p>
+ </div>
+ <div class="categories">
+  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=700" alt="Natureza"><h3>Cuias</h3></a>
+  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=700" alt="Artesanato"><h3>Facas</h3></a>
+  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=700" alt="Acessórios"><h3>Bombas</h3></a>
+  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=700" alt="Chá"><h3>Erva-mate</h3></a>
+  <a class="category" href="#personalizados"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=700" alt="Presentes artesanais"><h3>Personalizados</h3></a>
+  <a class="category" href="#presentes"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=700" alt="Presentes"><h3>Cestas de presentes</h3></a>
+ </div>
+</section>
+
+<section class="section products" id="produtos">
+ <div class="section-head">
+  <span>SELEÇÃO ESPECIAL</span>
+  <h2>Destaques da loja</h2>
+  <p>Uma seleção especial para quem valoriza nossas tradições.</p>
+ </div>
+ <div class="product-grid">
+  <article class="product">
+   <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600" alt="Produto artesanal">
+   <div class="product-info"><small>CHIMARRÃO</small><h3>Cuia artesanal</h3><p>Uma companheira especial para a hora do mate.</p><a href="#contato">CONSULTAR PRODUTO →</a></div>
+  </article>
+  <article class="product">
+   <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=600" alt="Artesanato">
+   <div class="product-info"><small>TRADIÇÃO</small><h3>Faca gaúcha</h3><p>Estilo e tradição em uma peça especial.</p><a href="#contato">CONSULTAR PRODUTO →</a></div>
+  </article>
+  <article class="product">
+   <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600" alt="Acessório">
+   <div class="product-info"><small>ACESSÓRIOS</small><h3>Bomba de chimarrão</h3><p>Um acessório indispensável para o teu mate.</p><a href="#contato">CONSULTAR PRODUTO →</a></div>
+  </article>
+  <article class="product">
+   <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=600" alt="Presente">
+   <div class="product-info"><small>PRESENTE ESPECIAL</small><h3>Kit para presentear</h3><p>Uma opção especial para surpreender alguém.</p><a href="#contato">CONSULTAR PRODUTO →</a></div>
+  </article>
+ </div>
+</section>
+
+<section class="section custom" id="personalizados">
+ <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=900" alt="Personalização artesanal">
+ <div>
+  <span class="eyebrow">FEITO PARA VOCÊ</span>
+  <h2>Personalize do seu jeito.</h2>
+  <p>Produtos personalizados para transformar uma peça especial em algo único. Escolha os detalhes e crie um presente cheio de significado.</p>
+  <a href="#contato" class="btn">QUERO PERSONALIZAR →</a>
+ </div>
+</section>
+
+<section class="section gift" id="presentes">
+ <div>
+  <span class="eyebrow">PRESENTEIE COM CARINHO</span>
+  <h2>Momentos especiais merecem presentes especiais.</h2>
+  <p>Nossas cestas de presentes são pensadas para surpreender. Uma combinação de tradição, carinho e personalidade para celebrar ocasiões especiais.</p>
+  <a href="#contato" class="btn">CONHECER AS CESTAS →</a>
+ </div>
+ <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=900" alt="Cesta de presentes">
+</section>
+
+<section class="quote">
+ <h2>“A tradição não se perde. Ela se vive.”</h2>
+ <p>GAUDDÉRIO — ARTIGOS GAÚCHOS</p>
+</section>
+</main>
+
+<footer id="contato">
+ <div class="footer-grid">
+  <div>
+   <h3>GAUDDÉRIO</h3>
+   <p>Presente, Chimarrão e Churrasco.</p>
+   <p>Tradição gaúcha em produtos especiais para todos os momentos.</p>
+  </div>
+  <div>
+   <h4>NAVEGAÇÃO</h4>
+   <p><a href="#inicio">Início</a></p>
+   <p><a href="#categorias">Categorias</a></p>
+   <p><a href="#produtos">Produtos</a></p>
+  </div>
+  <div>
+   <h4>ATENDIMENTO</h4>
+   <p><a href="#personalizados">Personalizados</a></p>
+   <p><a href="#presentes">Cestas de presentes</a></p>
+   <p><a href="#" onclick="window.open('https://wa.me/?text=Olá! Gostaria de conhecer os produtos da Gauddério.','_blank');return false;">Fale conosco</a></p>
+  </div>
+ </div>
+ <div class="copyright">© 2026 GAUDDÉRIO ARTIGOS GAÚCHOS. TODOS OS DIREITOS RESERVADOS.</div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/?text=Olá! Gostaria de conhecer os produtos da Gauddério." target="_blank" aria-label="WhatsApp">☏</a>
+
+</body>
+</html>
