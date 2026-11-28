@@ -24,7 +24,7 @@ nav{display:flex;align-items:center;justify-content:flex-end;gap:22px;flex:1;fon
 nav a{white-space:nowrap}
 nav a:hover{color:var(--green2)}
 .menu{display:none;border:0;background:none;color:var(--dark);font-size:27px}
-.hero{min-height:590px;display:flex;align-items:center;padding:75px 8%;color:#fff;background:linear-gradient(90deg,rgba(23,31,23,.88) 0%,rgba(23,31,23,.58) 48%,rgba(23,31,23,.12) 100%),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=85') center 55%/cover}
+.hero{min-height:590px;display:flex;align-items:center;padding:75px 8%;color:#fff;background:linear-gradient(90deg,rgba(23,31,23,.88) 0%,rgba(23,31,23,.58) 48%,rgba(23,31,23,.12) 100%),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=85') center 55%/cover}
 .hero-content{max-width:620px}
 .eyebrow{color:#e0c58e;font-size:10px;letter-spacing:3.5px;font-weight:700;text-transform:uppercase}
 .hero h1{font-family:'Playfair Display',serif;font-size:clamp(43px,6vw,72px);line-height:1.06;margin:19px 0}
@@ -38,8 +38,10 @@ nav a:hover{color:var(--green2)}
 .section-head p{font-size:13px;color:var(--muted)}
 .categories{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
 .category{height:245px;position:relative;overflow:hidden;background:#d9d2c4}
-.category img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
-.category:hover img{transform:scale(1.06)}
+.category img{display:none}
+.category{display:flex;align-items:flex-end;padding:22px;background:linear-gradient(135deg,#5b432c,#1e2b20 75%);transition:filter .25s}
+.category:hover{filter:brightness(1.12)}
+.category .tile-art{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:clamp(62px,8vw,96px);opacity:.88;background:radial-gradient(circle at 50% 42%,#c7a66b55,transparent 48%)}
 .category:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.78))}
 .category h3{position:absolute;z-index:1;bottom:21px;left:22px;color:white;font:600 25px 'Playfair Display',serif}
 .benefits{background:var(--cream);display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:27px 7%;text-align:center}
@@ -49,14 +51,16 @@ nav a:hover{color:var(--green2)}
 .products{background:#f0ede5}
 .product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .product{background:#fff;padding-bottom:19px}
-.product img{width:100%;height:225px;object-fit:cover}
+.product img{display:none}
+.product-visual{height:225px;display:flex;align-items:center;justify-content:center;font-size:76px;background:radial-gradient(circle at 50% 38%,#c7a66b66,transparent 44%),linear-gradient(135deg,#765537,#202820);color:#f7e9c8}
 .product-info{padding:16px}
 .product-info small{font-size:9px;letter-spacing:2px;color:var(--green);font-weight:700}
 .product-info h3{font:600 20px 'Playfair Display',serif;margin:8px 0}
 .product-info p{font-size:12px;color:var(--muted);line-height:1.65}
 .product-info a{display:inline-block;margin-top:14px;font-size:10px;font-weight:700;color:var(--green);border-bottom:1px solid var(--gold);padding-bottom:4px}
 .custom{background:var(--dark);color:#fff;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px}
-.custom img,.gift img{width:100%;height:370px;object-fit:cover}
+.custom img,.gift img{display:none}
+.custom-art,.gift-art{height:370px;display:flex;align-items:center;justify-content:center;font-size:110px;background:radial-gradient(circle at 50% 42%,#c7a66b55,transparent 45%),linear-gradient(135deg,#765537,#202820)}
 .custom h2,.gift h2{font:600 clamp(31px,4vw,43px) 'Playfair Display',serif;margin:14px 0}
 .custom p,.gift p{font-size:14px;line-height:1.9;color:#d5d1c7}
 .gift{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px}
@@ -84,10 +88,10 @@ footer a:hover{color:#fff}
  .category h3{font-size:20px;left:14px;bottom:15px}
  .section{padding:57px 5%}
  .product-grid{grid-template-columns:repeat(2,1fr);gap:12px}
- .product img{height:165px}
+ .product-visual{height:165px;font-size:58px}
  .product-info{padding:12px}
  .custom,.gift{grid-template-columns:1fr;gap:25px}
- .custom img,.gift img{height:270px}
+ .custom-art,.gift-art{height:270px;font-size:80px}
  .custom h2,.gift h2{font-size:33px}
  .benefits{padding:24px 5%;gap:10px}
  .benefit strong{font-size:14px}
@@ -119,12 +123,12 @@ footer a:hover{color:#fff}
 <section class="section" id="categorias">
  <div class="section-head"><span>EXPLORE NOSSO UNIVERSO</span><h2>Nossas categorias</h2><p>Tradição e qualidade para todos os momentos.</p></div>
  <div class="categories">
-  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=85" alt="Bebida quente"><h3>Cuias</h3></a>
-  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=85" alt="Artesanato"><h3>Facas</h3></a>
-  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=85" alt="Acessórios"><h3>Bombas</h3></a>
-  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=85" alt="Erva-mate"><h3>Erva-mate</h3></a>
-  <a class="category" href="#personalizados"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=85" alt="Produto artesanal"><h3>Personalizados</h3></a>
-  <a class="category" href="#presentes"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=800&q=85" alt="Presente embalado"><h3>Cestas de presentes</h3></a>
+  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=85" alt="Bebida quente"><span class="tile-art" aria-hidden="true">🧉</span><h3>Cuias</h3></a>
+  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=85" alt="Artesanato"><span class="tile-art" aria-hidden="true">🔪</span><h3>Facas</h3></a>
+  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=85" alt="Acessórios"><span class="tile-art" aria-hidden="true">🥄</span><h3>Bombas</h3></a>
+  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=85" alt="Erva-mate"><span class="tile-art" aria-hidden="true">🌿</span><h3>Erva-mate</h3></a>
+  <a class="category" href="#personalizados"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=85" alt="Produto artesanal"><span class="tile-art" aria-hidden="true">✨</span><h3>Personalizados</h3></a>
+  <a class="category" href="#presentes"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=800&q=85" alt="Presente embalado"><span class="tile-art" aria-hidden="true">🎁</span><h3>Cestas de presentes</h3></a>
  </div>
 </section>
 <section class="benefits" aria-label="Diferenciais">
@@ -135,19 +139,19 @@ footer a:hover{color:#fff}
 <section class="section products" id="produtos">
  <div class="section-head"><span>SELEÇÃO ESPECIAL</span><h2>Destaques da loja</h2><p>Uma seleção especial para quem valoriza nossas tradições.</p></div>
  <div class="product-grid">
-  <article class="product"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=85" alt="Imagem ilustrativa de cuia"><div class="product-info"><small>CHIMARRÃO</small><h3>Cuia artesanal</h3><p>Uma companheira especial para a hora do mate.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
-  <article class="product"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=700&q=85" alt="Imagem ilustrativa de faca"><div class="product-info"><small>TRADIÇÃO</small><h3>Faca gaúcha</h3><p>Estilo e tradição em uma peça especial.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
-  <article class="product"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=85" alt="Imagem ilustrativa de bomba"><div class="product-info"><small>ACESSÓRIOS</small><h3>Bomba de chimarrão</h3><p>Um acessório indispensável para o teu mate.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
-  <article class="product"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=700&q=85" alt="Imagem ilustrativa de cesta"><div class="product-info"><small>PRESENTE ESPECIAL</small><h3>Kit para presentear</h3><p>Uma opção especial para surpreender alguém.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
+  <article class="product"><div class="product-visual" aria-label="Imagem ilustrativa de cuia">🧉</div><div class="product-info"><small>CHIMARRÃO</small><h3>Cuia artesanal</h3><p>Uma companheira especial para a hora do mate.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
+  <article class="product"><div class="product-visual" aria-label="Imagem ilustrativa de faca">🔪</div><div class="product-info"><small>TRADIÇÃO</small><h3>Faca gaúcha</h3><p>Estilo e tradição em uma peça especial.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
+  <article class="product"><div class="product-visual" aria-label="Imagem ilustrativa de bomba">🥄</div><div class="product-info"><small>ACESSÓRIOS</small><h3>Bomba de chimarrão</h3><p>Um acessório indispensável para o teu mate.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
+  <article class="product"><div class="product-visual" aria-label="Imagem ilustrativa de cesta">🎁</div><div class="product-info"><small>PRESENTE ESPECIAL</small><h3>Kit para presentear</h3><p>Uma opção especial para surpreender alguém.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
  </div>
 </section>
 <section class="section custom" id="personalizados">
- <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=85" alt="Imagem ilustrativa de artesanato personalizado">
+ <div class="custom-art" aria-label="Ilustração de produto personalizado">🪵</div>
  <div><span class="eyebrow">FEITO PARA VOCÊ</span><h2>Personalize do seu jeito.</h2><p>Produtos personalizados para transformar uma peça especial em algo único. Escolha os detalhes e crie um presente cheio de significado.</p><a href="#contato" class="btn">QUERO PERSONALIZAR →</a></div>
 </section>
 <section class="section gift" id="presentes">
  <div><span class="eyebrow">PRESENTEIE COM CARINHO</span><h2>Momentos especiais merecem presentes especiais.</h2><p>Nossas cestas de presentes são pensadas para surpreender. Uma combinação de tradição, carinho e personalidade para celebrar ocasiões especiais.</p><a href="#contato" class="btn">CONHECER AS CESTAS →</a></div>
- <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=1000&q=85" alt="Imagem ilustrativa de presente">
+ <div class="gift-art" aria-label="Ilustração de cesta de presentes">🎁</div>
 </section>
 <section class="quote"><h2>“A tradição não se perde. Ela se vive.”</h2><p>GAUDDÉRIO — ARTIGOS GAÚCHOS</p></section>
 </main>
