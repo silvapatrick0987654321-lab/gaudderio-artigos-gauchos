@@ -41,7 +41,8 @@ nav a:hover{color:var(--green2)}
 .category img{display:none}
 .category{display:flex;align-items:flex-end;padding:22px;background:linear-gradient(135deg,#5b432c,#1e2b20 75%);transition:filter .25s}
 .category:hover{filter:brightness(1.12)}
-.category .tile-art{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:clamp(62px,8vw,96px);opacity:.88;background:radial-gradient(circle at 50% 42%,#c7a66b55,transparent 48%)}
+.category .tile-art{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:22px;opacity:.96;background:radial-gradient(circle at 50% 42%,#c7a66b55,transparent 48%)}
+.category .tile-art svg{width:min(78%,230px);height:80%;filter:drop-shadow(0 12px 12px #0005)}
 .category:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.78))}
 .category h3{position:absolute;z-index:1;bottom:21px;left:22px;color:white;font:600 25px 'Playfair Display',serif}
 .benefits{background:var(--cream);display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:27px 7%;text-align:center}
@@ -52,7 +53,8 @@ nav a:hover{color:var(--green2)}
 .product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .product{background:#fff;padding-bottom:19px}
 .product img{display:none}
-.product-visual{height:225px;display:flex;align-items:center;justify-content:center;font-size:76px;background:radial-gradient(circle at 50% 38%,#c7a66b66,transparent 44%),linear-gradient(135deg,#765537,#202820);color:#f7e9c8}
+.product-visual{height:225px;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(circle at 50% 38%,#c7a66b66,transparent 44%),linear-gradient(135deg,#765537,#202820);color:#f7e9c8}
+.product-visual svg{width:100%;height:100%;max-width:260px;filter:drop-shadow(0 12px 12px #0004)}
 .product-info{padding:16px}
 .product-info small{font-size:9px;letter-spacing:2px;color:var(--green);font-weight:700}
 .product-info h3{font:600 20px 'Playfair Display',serif;margin:8px 0}
@@ -60,7 +62,8 @@ nav a:hover{color:var(--green2)}
 .product-info a{display:inline-block;margin-top:14px;font-size:10px;font-weight:700;color:var(--green);border-bottom:1px solid var(--gold);padding-bottom:4px}
 .custom{background:var(--dark);color:#fff;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px}
 .custom img,.gift img{display:none}
-.custom-art,.gift-art{height:370px;display:flex;align-items:center;justify-content:center;font-size:110px;background:radial-gradient(circle at 50% 42%,#c7a66b55,transparent 45%),linear-gradient(135deg,#765537,#202820)}
+.custom-art,.gift-art{height:370px;display:flex;align-items:center;justify-content:center;padding:32px;background:radial-gradient(circle at 50% 42%,#c7a66b55,transparent 45%),linear-gradient(135deg,#765537,#202820)}
+.custom-art svg,.gift-art svg{width:100%;height:100%;max-width:360px;filter:drop-shadow(0 15px 15px #0005)}
 .custom h2,.gift h2{font:600 clamp(31px,4vw,43px) 'Playfair Display',serif;margin:14px 0}
 .custom p,.gift p{font-size:14px;line-height:1.9;color:#d5d1c7}
 .gift{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px}
@@ -88,10 +91,10 @@ footer a:hover{color:#fff}
  .category h3{font-size:20px;left:14px;bottom:15px}
  .section{padding:57px 5%}
  .product-grid{grid-template-columns:repeat(2,1fr);gap:12px}
- .product-visual{height:165px;font-size:58px}
+ .product-visual{height:165px;padding:14px}
  .product-info{padding:12px}
  .custom,.gift{grid-template-columns:1fr;gap:25px}
- .custom-art,.gift-art{height:270px;font-size:80px}
+ .custom-art,.gift-art{height:270px;padding:20px}
  .custom h2,.gift h2{font-size:33px}
  .benefits{padding:24px 5%;gap:10px}
  .benefit strong{font-size:14px}
@@ -111,6 +114,67 @@ footer a:hover{color:#fff}
  </nav>
  <button class="menu" id="menuButton" aria-label="Abrir menu" aria-expanded="false">☰</button>
 </header>
+
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden">
+ <defs>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c58a4d"/><stop offset=".55" stop-color="#80502f"/><stop offset="1" stop-color="#4b2d20"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f0dc"/><stop offset=".45" stop-color="#aeb5ad"/><stop offset="1" stop-color="#59635e"/></linearGradient>
+  <linearGradient id="goldMetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4d99b"/><stop offset=".5" stop-color="#b98a45"/><stop offset="1" stop-color="#72502d"/></linearGradient>
+  <linearGradient id="leather" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a66b43"/><stop offset="1" stop-color="#503324"/></linearGradient>
+ </defs>
+ <symbol id="art-cuia" viewBox="0 0 240 200">
+  <ellipse cx="120" cy="177" rx="75" ry="10" fill="#171b15" opacity=".22"/>
+  <path d="M67 62 Q120 42 173 62 L160 147 Q120 180 80 147Z" fill="url(#wood)" stroke="#e0b477" stroke-width="3"/>
+  <ellipse cx="120" cy="62" rx="54" ry="17" fill="#d6d0bb" stroke="#8e927f" stroke-width="5"/>
+  <ellipse cx="120" cy="62" rx="42" ry="10" fill="#34442d"/>
+  <path d="M120 59 L160 7" stroke="url(#metal)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M153 15 L168 0" stroke="#e7e5d8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M92 84 Q105 111 98 145" stroke="#e5b77c" stroke-width="3" opacity=".5" fill="none"/>
+  <path d="M120 57 Q115 42 126 32 Q138 43 130 57" fill="#789348"/>
+ </symbol>
+ <symbol id="art-faca" viewBox="0 0 240 200">
+  <ellipse cx="120" cy="172" rx="83" ry="9" fill="#171b15" opacity=".2"/>
+  <path d="M44 126 L117 54 Q137 36 160 42 L195 52 Q204 55 197 63 L143 112 L74 151Z" fill="url(#metal)" stroke="#e7e4d7" stroke-width="3"/>
+  <path d="M43 126 L76 150 L42 170 Q31 175 25 165 L19 151 Q17 143 25 137Z" fill="url(#leather)" stroke="#d4a46d" stroke-width="3"/>
+  <path d="M33 145 L57 161 M43 136 L67 153" stroke="#e1c18b" stroke-width="3"/>
+  <circle cx="39" cy="151" r="3" fill="#e8d4ad"/><circle cx="53" cy="161" r="3" fill="#e8d4ad"/>
+  <path d="M83 125 L179 56" stroke="#fff" stroke-width="3" opacity=".55"/>
+ </symbol>
+ <symbol id="art-bomba" viewBox="0 0 240 200">
+  <ellipse cx="120" cy="175" rx="67" ry="8" fill="#171b15" opacity=".2"/>
+  <path d="M118 145 Q107 87 127 27 Q131 15 141 20 Q149 24 144 36 L131 148Z" fill="url(#metal)" stroke="#f3f0e4" stroke-width="2"/>
+  <path d="M124 25 Q139 10 155 21 L163 32 Q145 42 128 39Z" fill="#b9c0b8" stroke="#e6e4d9" stroke-width="3"/>
+  <path d="M117 144 L133 144 L131 157 L116 157Z" fill="url(#goldMetal)"/>
+  <path d="M111 157 Q124 166 139 157" fill="none" stroke="#d8b477" stroke-width="4"/>
+  <path d="M127 56 L143 49" stroke="#fff" stroke-width="3" opacity=".7"/>
+ </symbol>
+ <symbol id="art-erva" viewBox="0 0 240 200">
+  <path d="M119 169 Q117 100 125 32" fill="none" stroke="#8a6338" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#71884c" stroke="#c3c98b" stroke-width="2">
+   <path d="M120 63 Q65 12 43 51 Q65 91 120 63Z"/><path d="M124 91 Q175 37 199 75 Q176 119 124 91Z"/>
+   <path d="M119 119 Q61 75 47 112 Q69 150 119 119Z"/><path d="M126 139 Q177 99 194 133 Q174 168 126 139Z"/>
+  </g>
+  <path d="M120 169 Q91 183 72 165 Q88 145 120 169Z" fill="#9eaa65"/>
+  <ellipse cx="120" cy="181" rx="65" ry="7" fill="#171b15" opacity=".18"/>
+ </symbol>
+ <symbol id="art-cesta" viewBox="0 0 240 200">
+  <ellipse cx="120" cy="177" rx="82" ry="9" fill="#171b15" opacity=".2"/>
+  <path d="M47 86 L193 86 L178 163 Q120 180 62 163Z" fill="url(#wood)" stroke="#d7b37b" stroke-width="4"/>
+  <path d="M69 87 Q77 19 120 19 Q163 19 171 87" fill="none" stroke="#b88d57" stroke-width="10"/>
+  <path d="M77 91 L163 91 M72 112 L168 112 M67 133 L173 133" stroke="#d9b77f" stroke-width="5" opacity=".8"/>
+  <rect x="77" y="48" width="35" height="42" rx="5" fill="#f0dfbd"/><rect x="124" y="39" width="39" height="51" rx="5" fill="#6f8052"/>
+  <path d="M94 49 Q94 32 108 31 Q120 32 120 48" fill="none" stroke="#c7a66b" stroke-width="5"/>
+  <path d="M120 85 Q100 66 91 80 Q90 96 120 105 Q150 96 149 80 Q140 66 120 85Z" fill="#a84d3e"/>
+ </symbol>
+ <symbol id="art-personalizado" viewBox="0 0 240 200">
+  <rect x="39" y="25" width="162" height="146" rx="10" fill="url(#wood)" stroke="#d6ad73" stroke-width="4"/>
+  <rect x="52" y="38" width="136" height="120" rx="5" fill="none" stroke="#e5c18b" stroke-width="2"/>
+  <path d="M120 61 C91 34 67 72 120 117 C173 72 149 34 120 61Z" fill="none" stroke="#e7c58e" stroke-width="5"/>
+  <path d="M79 137 Q120 119 161 137" fill="none" stroke="#e7c58e" stroke-width="3"/>
+  <text x="120" y="151" text-anchor="middle" fill="#f2dfbb" font-size="10" letter-spacing="2">SEU NOME</text>
+ </symbol>
+</svg>
+
 <main>
 <section class="hero" id="inicio">
  <div class="hero-content">
@@ -123,12 +187,12 @@ footer a:hover{color:#fff}
 <section class="section" id="categorias">
  <div class="section-head"><span>EXPLORE NOSSO UNIVERSO</span><h2>Nossas categorias</h2><p>Tradição e qualidade para todos os momentos.</p></div>
  <div class="categories">
-  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=85" alt="Bebida quente"><span class="tile-art" aria-hidden="true">🧉</span><h3>Cuias</h3></a>
-  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=85" alt="Artesanato"><span class="tile-art" aria-hidden="true">🔪</span><h3>Facas</h3></a>
-  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=85" alt="Acessórios"><span class="tile-art" aria-hidden="true">🥄</span><h3>Bombas</h3></a>
-  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=85" alt="Erva-mate"><span class="tile-art" aria-hidden="true">🌿</span><h3>Erva-mate</h3></a>
-  <a class="category" href="#personalizados"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=85" alt="Produto artesanal"><span class="tile-art" aria-hidden="true">✨</span><h3>Personalizados</h3></a>
-  <a class="category" href="#presentes"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=800&q=85" alt="Presente embalado"><span class="tile-art" aria-hidden="true">🎁</span><h3>Cestas de presentes</h3></a>
+  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=85" alt="Bebida quente"><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 240 200"><use href="#art-cuia"></use></svg></span><h3>Cuias</h3></a>
+  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=85" alt="Artesanato"><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 240 200"><use href="#art-faca"></use></svg></span><h3>Facas</h3></a>
+  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=85" alt="Acessórios"><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 240 200"><use href="#art-bomba"></use></svg></span><h3>Bombas</h3></a>
+  <a class="category" href="#produtos"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=85" alt="Erva-mate"><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 240 200"><use href="#art-erva"></use></svg></span><h3>Erva-mate</h3></a>
+  <a class="category" href="#personalizados"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=85" alt="Produto artesanal"><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 240 200"><use href="#art-personalizado"></use></svg></span><h3>Personalizados</h3></a>
+  <a class="category" href="#presentes"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=800&q=85" alt="Presente embalado"><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 240 200"><use href="#art-cesta"></use></svg></span><h3>Cestas de presentes</h3></a>
  </div>
 </section>
 <section class="benefits" aria-label="Diferenciais">
@@ -139,19 +203,19 @@ footer a:hover{color:#fff}
 <section class="section products" id="produtos">
  <div class="section-head"><span>SELEÇÃO ESPECIAL</span><h2>Destaques da loja</h2><p>Uma seleção especial para quem valoriza nossas tradições.</p></div>
  <div class="product-grid">
-  <article class="product"><div class="product-visual" aria-label="Imagem ilustrativa de cuia">🧉</div><div class="product-info"><small>CHIMARRÃO</small><h3>Cuia artesanal</h3><p>Uma companheira especial para a hora do mate.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
-  <article class="product"><div class="product-visual" aria-label="Imagem ilustrativa de faca">🔪</div><div class="product-info"><small>TRADIÇÃO</small><h3>Faca gaúcha</h3><p>Estilo e tradição em uma peça especial.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
-  <article class="product"><div class="product-visual" aria-label="Imagem ilustrativa de bomba">🥄</div><div class="product-info"><small>ACESSÓRIOS</small><h3>Bomba de chimarrão</h3><p>Um acessório indispensável para o teu mate.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
-  <article class="product"><div class="product-visual" aria-label="Imagem ilustrativa de cesta">🎁</div><div class="product-info"><small>PRESENTE ESPECIAL</small><h3>Kit para presentear</h3><p>Uma opção especial para surpreender alguém.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
+  <article class="product"><div class="product-visual" aria-label="Cuia artesanal ilustrativa"><svg viewBox="0 0 240 200"><use href="#art-cuia"></use></svg></div><div class="product-info"><small>CHIMARRÃO</small><h3>Cuia artesanal</h3><p>Uma companheira especial para a hora do mate.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
+  <article class="product"><div class="product-visual" aria-label="Faca gaúcha ilustrativa"><svg viewBox="0 0 240 200"><use href="#art-faca"></use></svg></div><div class="product-info"><small>TRADIÇÃO</small><h3>Faca gaúcha</h3><p>Estilo e tradição em uma peça especial.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
+  <article class="product"><div class="product-visual" aria-label="Bomba de chimarrão ilustrativa"><svg viewBox="0 0 240 200"><use href="#art-bomba"></use></svg></div><div class="product-info"><small>ACESSÓRIOS</small><h3>Bomba de chimarrão</h3><p>Um acessório indispensável para o teu mate.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
+  <article class="product"><div class="product-visual" aria-label="Cesta de presentes ilustrativa"><svg viewBox="0 0 240 200"><use href="#art-cesta"></use></svg></div><div class="product-info"><small>PRESENTE ESPECIAL</small><h3>Kit para presentear</h3><p>Uma opção especial para surpreender alguém.</p><a href="#contato">CONSULTAR PRODUTO →</a></div></article>
  </div>
 </section>
 <section class="section custom" id="personalizados">
- <div class="custom-art" aria-label="Ilustração de produto personalizado">🪵</div>
+ <div class="custom-art" aria-label="Ilustração de peça personalizada"><svg viewBox="0 0 240 200"><use href="#art-personalizado"></use></svg></div>
  <div><span class="eyebrow">FEITO PARA VOCÊ</span><h2>Personalize do seu jeito.</h2><p>Produtos personalizados para transformar uma peça especial em algo único. Escolha os detalhes e crie um presente cheio de significado.</p><a href="#contato" class="btn">QUERO PERSONALIZAR →</a></div>
 </section>
 <section class="section gift" id="presentes">
  <div><span class="eyebrow">PRESENTEIE COM CARINHO</span><h2>Momentos especiais merecem presentes especiais.</h2><p>Nossas cestas de presentes são pensadas para surpreender. Uma combinação de tradição, carinho e personalidade para celebrar ocasiões especiais.</p><a href="#contato" class="btn">CONHECER AS CESTAS →</a></div>
- <div class="gift-art" aria-label="Ilustração de cesta de presentes">🎁</div>
+ <div class="gift-art" aria-label="Ilustração de cesta de presentes"><svg viewBox="0 0 240 200"><use href="#art-cesta"></use></svg></div>
 </section>
 <section class="quote"><h2>“A tradição não se perde. Ela se vive.”</h2><p>GAUDDÉRIO — ARTIGOS GAÚCHOS</p></section>
 </main>
